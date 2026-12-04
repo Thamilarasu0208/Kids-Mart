@@ -52,7 +52,7 @@ export const register = async (req, res) => {
       password: hashedPassword,
       phone,
       address,
-      role: "admin"
+      role: "parent"
     });
 
     const token = generateToken(user._id);
