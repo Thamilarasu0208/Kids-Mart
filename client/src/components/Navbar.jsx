@@ -25,12 +25,11 @@ function Navbar() {
     const isAdmin = token && user?.role === 'admin';
 
     const handleLogout = () => {
-        localStorage.removeItem('token');
-        localStorage.removeItem('user');
+    localStorage.removeItem('token');
+    localStorage.removeItem('user');
 
-        navigate('/login');
-        window.location.reload();
-    };
+    navigate('/login', { replace: true });
+};
 
     return (
         <header className="bg-white shadow-md">
